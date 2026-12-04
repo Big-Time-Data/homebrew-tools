@@ -1,28 +1,28 @@
 class BigTimerCli < Formula
   desc "Command-line client for the BigTimer team server"
   homepage "https://github.com/Big-Time-Data/big-timer-releases"
-  version "1.0.30"
+  version "1.0.31"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_darwin_arm64.tar.gz"
-      sha256 "2dda7a2218956b5551b721209d4a50fcf22c768ab83a82f90d9e926d536b62a0"
+      sha256 "43073f5390be94144e8dff46338f7d9d4aa36fe90731ce4ae98b6b14c3e18e02"
     end
     on_intel do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_darwin_amd64.tar.gz"
-      sha256 "98a6c7619de2fa7b442b9680d722674d408dad4fbe9cf7c8f31d6684276f8beb"
+      sha256 "bbd62a1c0fabfcf646664da6e29476fa792c4bcbcfd7269a04c4d61ef6dd43b8"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_linux_arm64.tar.gz"
-      sha256 "5f33919f16a04f4bfdf78196196a0631d826d5ee0d5abab6054cd848939f02a2"
+      sha256 "08677bdcbfc36f9d5bdb132baeb8ada5fee5cbec287af96a366518275575dbb0"
     end
     on_intel do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_linux_amd64.tar.gz"
-      sha256 "77c2f1db62c985180295abbe72103ed3fe84ad0b97fa6686c3cad470fa91d75c"
+      sha256 "eeb756dff7bafbaede95add80486000b4d445266a074836a2144347d9fcf96b9"
     end
   end
 
