@@ -1,6 +1,6 @@
 cask "big-timer" do
-  version "0.2.21"
-  sha256 "96436cdab43140a90d053e35f69c4c24b4248faa097b0d7d74daa4f26c856da5"
+  version "0.2.22"
+  sha256 "b6b446ac5941eb36cf8e0e4e0323ead51358f8e0c4837db3369ac6ee067bd160"
 
   url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/v#{version}/BigTimer-#{version}.dmg"
   name "Big-Timer"
