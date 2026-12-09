@@ -5,20 +5,20 @@
 class Mcpq < Formula
   desc "Let an LLM query a customer's warehouse and find the context it needs"
   homepage "https://github.com/Big-Time-Data/mcp-query"
-  version "0.0.31"
+  version "0.0.32"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.31/mcpq_darwin_amd64.tar.gz"
-      sha256 "91d1b194403a25895dd6f6ede7b4843ff8f333935a1659a2c06748dbcf143e4b"
+      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.32/mcpq_darwin_amd64.tar.gz"
+      sha256 "b0faf2b7fcf22e43ba8019074081a676c7deff4ddfa5b142a37c98ce36539398"
 
       define_method(:install) do
         bin.install "mcpq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.31/mcpq_darwin_arm64.tar.gz"
-      sha256 "3ed57d2eb9c2d5f8a0c7d91c6bda70e05c40725b076e6784a29ff5542796c4df"
+      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.32/mcpq_darwin_arm64.tar.gz"
+      sha256 "75fa8d85db3666a2107f6de00016c5f7e778386f6fe1e2ef31c95c844f05d8bb"
 
       define_method(:install) do
         bin.install "mcpq"
@@ -28,15 +28,15 @@ class Mcpq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.31/mcpq_linux_amd64.tar.gz"
-      sha256 "8014914d50bc47ad1f83834c0b9d6b9952f72b83a11287f85b26273e8d7b1d2e"
+      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.32/mcpq_linux_amd64.tar.gz"
+      sha256 "c19557e85edc18bd7e2fed6935647d5581e0649b3cb72f955a9fa42ba8f45a86"
       define_method(:install) do
         bin.install "mcpq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.31/mcpq_linux_arm64.tar.gz"
-      sha256 "c5af41ad9201ef1a9d40841a972d892a11f36ebddf411bcddab42d788d0556a3"
+      url "https://github.com/Big-Time-Data/homebrew-tools/releases/download/v0.0.32/mcpq_linux_arm64.tar.gz"
+      sha256 "626cf113d8f2df39521811e69d40777a00ac3c78f549ceec834a280730bd0d11"
       define_method(:install) do
         bin.install "mcpq"
       end
