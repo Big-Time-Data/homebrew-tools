@@ -7,22 +7,22 @@ class BigTimerCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_darwin_arm64.tar.gz"
-      sha256 "06a14359982d026338f5b1f26df78f086f6d7cab2937c58a1b0a0654c9cb5f9f"
+      sha256 "3837f9295c20f2b5a9cf90a410db541f90099e7adf16d4665f6659dc3c6157f9"
     end
     on_intel do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_darwin_amd64.tar.gz"
-      sha256 "b446ebb985d55aab83794f60b27bfa65921e5c99ee45b0fd42fd644e1d20dd47"
+      sha256 "b52a1780bf33f37c7661f8a9ad5bd7d01a990a08dd9be2f6c7de2e3f0b39b6cd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_linux_arm64.tar.gz"
-      sha256 "e5e1d172c53bacabaffe0eaaa9dee404551ee56c7361a2f10605c5d9542a0d0a"
+      sha256 "168491337596063d7cf6cdfc23135b040fc655c86be15bce640271967084944e"
     end
     on_intel do
       url "https://github.com/Big-Time-Data/big-timer-releases/releases/download/cli-v#{version}/big-timer-cli_#{version}_linux_amd64.tar.gz"
-      sha256 "1ec16b15cb7027ecc217fe39c3786c71390edf35be1b0e19bde56a9484195c66"
+      sha256 "3fc5ab05b8cc6db0de4d7f8a8f40200c0168df56537af224b833181b839c2d72"
     end
   end
 
